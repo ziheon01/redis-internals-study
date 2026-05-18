@@ -1,0 +1,19 @@
+{
+  "name": "redis-internals-study",
+  "version": "1.0.0",
+  "description": "Redis 메모리 파편화 및 파이프라이닝 성능 검증 스터디",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "fragmentation": "tsx src/experiments/memory-fragmentation.ts",
+    "pipelining": "tsx src/experiments/pipelining-perf.ts"
+  },
+  "dependencies": {
+    "ioredis": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
